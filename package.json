@@ -1,5 +1,5 @@
 {
-  "name": "rent-car-tools-mcp-server",
+  "name": "@iflow-mcp/rent-car-tools-mcp-server",
   "version": "1.0.5",
   "description": "租车工具mcp服务",
   "type": "module",
