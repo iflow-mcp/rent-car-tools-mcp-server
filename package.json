@@ -1,6 +1,6 @@
 {
   "name": "@iflow-mcp/rent-car-tools-mcp-server",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "租车工具mcp服务",
   "type": "module",
   "main": "./build/index.js",
